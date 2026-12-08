@@ -1,1 +1,1 @@
-def greet(name): return f"Привет, {name}!"
+123
